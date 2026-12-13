@@ -1,6 +1,7 @@
 package com.example.controleGastosComAssistente.security;
 
 import com.example.controleGastosComAssistente.model.Usuario;
+import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.security.Keys;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
@@ -31,5 +32,11 @@ public class JwtService {
                 .expiration(new Date(agora.getTime() + expiracaoMs))
                 .signWith(key)
                 .compact();
+    }
+
+    public Long extrairUsuarioID(String token){
+        Claims claims = Jwts.parser().verifyWith(key).build().parseSignedClaims(token).getPayload();
+
+        return Long.valueOf(claims.getSubject());
     }
 }
