@@ -1,0 +1,38 @@
+<main class="chat" [class.no-painel]="painel()">
+  <header class="chat-topo">
+    <!-- routerLink troca de tela sem recarregar a página -->
+    @if (!painel()) {
+      <a routerLink="/" class="botao-icone" title="Voltar" aria-label="Voltar">←</a>
+    }
+    <div>
+      <h1>Assistente</h1>
+      <p>qwen2.5 via Spring AI</p>
+    </div>
+  </header>
+
+  <!-- #lista é o "apelido" que o viewChild('lista') do chat.ts procura -->
+  <section class="mensagens" #lista>
+    @for (m of mensagens(); track $index) {
+      <!-- a classe muda conforme o autor: usuario fica à direita, assistente à esquerda, erro em vermelho -->
+      <div [class]="'bolha ' + m.autor">{{ m.texto }}</div>
+    }
+    @if (enviando()) {
+      <div class="bolha assistente digitando"><span></span><span></span><span></span></div>
+    }
+  </section>
+
+  <div class="entrada">
+    <!-- [value] mostra o signal no campo; (input) atualiza o signal quando a pessoa digita -->
+    <textarea
+      rows="1"
+      placeholder="Ex.: Quanto gastei este mês?"
+      [value]="texto()"
+      (input)="texto.set($any($event.target).value)"
+      (keydown)="aoApertarTecla($event)"
+      [disabled]="enviando()"
+    ></textarea>
+    <button type="button" (click)="enviar()" [disabled]="enviando() || !texto().trim()">
+      {{ enviando() ? '...' : 'Enviar' }}
+    </button>
+  </div>
+</main>

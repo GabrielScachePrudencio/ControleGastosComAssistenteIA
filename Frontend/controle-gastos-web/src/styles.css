@@ -1,0 +1,86 @@
+/* Estilos globais (valem para o app todo) — tema escuro */
+:root {
+  --fundo: #0b0b0d;
+  --superficie: #17171b;
+  --superficie-2: #222228;
+  --borda: #2c2c33;
+  --texto: #f4f4f6;
+  --texto-suave: #9a9aa5;
+  --destaque: #ff7a1a;
+  --receita: #2bd47d;
+  --despesa: #ff5a5a;
+  --raio: 18px;
+  color-scheme: dark; /* deixa os controles nativos (date, select) escuros também */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, 'Segoe UI', system-ui, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2 {
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: var(--destaque);
+}
+
+/* Campos de formulário */
+input,
+select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  background: var(--superficie-2);
+  color: var(--texto);
+  font: inherit;
+  font-size: 15px;
+}
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--destaque);
+}
+input.ng-touched.ng-invalid,
+select.ng-touched.ng-invalid {
+  border-color: var(--despesa);
+}
+
+/* Botão principal */
+button {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--texto);
+  color: var(--fundo);
+  font: inherit;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+button:hover {
+  opacity: 0.88;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.receita {
+  color: var(--receita);
+}
+.despesa {
+  color: var(--despesa);
+}

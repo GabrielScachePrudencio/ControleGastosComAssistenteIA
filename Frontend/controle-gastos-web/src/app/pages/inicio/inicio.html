@@ -1,0 +1,215 @@
+<main class="pagina">
+  <header class="topo">
+    <div>
+      <p class="saudacao">Olá,</p>
+      <h1>{{ auth.sessao()?.nome }}</h1>
+    </div>
+    <div class="topo-acoes">
+      <select class="pilula" [value]="mes()" (change)="mes.set($any($event.target).value)" aria-label="Mês">
+        @for (m of mesesDisponiveis(); track m) {
+          <option [value]="m">{{ rotuloMes(m) }}</option>
+        }
+      </select>
+      <!-- no computador o botão fica aqui no topo; no celular, flutuando no rodapé -->
+      <button class="botao-novo-topo" (click)="adicionarNovaMovimentacao()">+ Nova movimentação</button>
+      <button class="botao-icone" (click)="auth.sair()" title="Sair" aria-label="Sair">⎋</button>
+    </div>
+  </header>
+
+  @if (carregando()) {
+    <p class="aviso">Carregando...</p>
+  } @else if (erro()) {
+    <p class="aviso despesa">{{ erro() }}</p>
+  } @else {
+  <!-- 3 áreas: graficos | chat | resto. Onde cada uma fica é decidido no inicio.css (grid-template-areas) -->
+  <div class="conteudo">
+   <!-- ESQUERDA: gráficos -->
+   <section class="painel painel-graficos">
+    <!-- Gráfico de rosca: cada <circle> pinta só um pedaço do contorno (stroke-dasharray)
+         e começa onde a fatia anterior terminou (stroke-dashoffset) -->
+    <div class="grafico">
+      <svg viewBox="0 0 200 200" role="img" [attr.aria-label]="'Gastos de ' + nomeMes()">
+        <circle class="trilho" cx="100" cy="100" [attr.r]="raio" />
+        @for (f of fatias(); track $index) {
+          <circle
+            class="fatia"
+            cx="100"
+            cy="100"
+            [attr.r]="raio"
+            [attr.stroke]="f.cor"
+            [attr.stroke-dasharray]="f.tamanho + ' ' + circunferencia"
+            [attr.stroke-dashoffset]="-f.inicio"
+          />
+        }
+      </svg>
+      <div class="grafico-centro">
+        <strong>{{ valorCurto(totalDespesas()) }}</strong>
+        <span>gastos neste mês</span>
+      </div>
+    </div>
+
+    <div class="titulo-secao">
+      <h2>Por categoria</h2>
+      <button class="botao-link" (click)="abrirModalCategoria()">+ Nova categoria</button>
+    </div>
+
+    <ul class="lista">
+      @for (g of gastosPorCategoria(); track g.nome) {
+        <li class="cartao">
+          <span class="icone" [style.background]="g.cor">{{ g.nome.charAt(0) }}</span>
+          <div class="info">
+            <strong>{{ g.nome }}</strong>
+            <span>{{ g.percentual | percent: '1.0-0' }}</span>
+            <span class="barra"><span [style.width.%]="g.percentual * 100" [style.background]="g.cor"></span></span>
+          </div>
+          <strong class="valor">{{ g.total | currency: 'BRL' }}</strong>
+        </li>
+      } @empty {
+        <li class="vazio">Nenhum gasto em {{ nomeMes() }}.</li>
+      }
+    </ul>
+   </section>
+
+   <!-- CENTRO: o chat, o mesmo componente da rota /chat, aqui em modo painel -->
+   <section class="painel painel-chat">
+    <app-chat [painel]="true" />
+   </section>
+
+   <!-- DIREITA: totais e movimentações -->
+   <section class="painel painel-lista">
+    <div class="resumo">
+      <p class="rotulo">Gastos em {{ nomeMes() }}</p>
+      <p class="total">{{ totalDespesas() | currency: 'BRL' }}</p>
+      <div class="mini-totais">
+        <div><span>Receitas</span><strong class="receita">{{ totalReceitas() | currency: 'BRL' }}</strong></div>
+        <div><span>Saldo</span><strong [class.despesa]="saldo() < 0">{{ saldo() | currency: 'BRL' }}</strong></div>
+      </div>
+    </div>
+
+    <div class="titulo-secao">
+      <h2>Movimentações</h2>
+      <select class="pilula" (change)="filtrarPorCategoria($any($event.target).value)" aria-label="Filtrar por categoria">
+        <option value="" [selected]="categoriaFiltro() === null">Todas</option>
+        @for (c of categorias(); track c.id) {
+          <option [value]="c.id" [selected]="categoriaFiltro() === c.id">{{ c.nome }}</option>
+        }
+      </select>
+    </div>
+
+    <ul class="lista">
+      @for (m of movsDoMes(); track m.movimentaca_id) {
+        <li class="cartao">
+          <span class="icone" [class.icone-receita]="m.tipoMovimentacao === 'RECEITA'" [class.icone-despesa]="m.tipoMovimentacao === 'DESPESA'">
+            {{ m.tipoMovimentacao === 'RECEITA' ? '↑' : '↓' }}
+          </span>
+          <div class="info">
+            <strong>{{ m.descricao }}</strong>
+            <span>{{ m.categoria_nome }} · {{ m.dataMovimentacao | date: 'dd/MM/yyyy' }}</span>
+          </div>
+          <!-- [class.x]="condição" liga a classe CSS só quando a condição é verdadeira -->
+          <strong class="valor" [class.receita]="m.tipoMovimentacao === 'RECEITA'">
+            {{ m.tipoMovimentacao === 'DESPESA' ? '-' : '+' }} {{ m.valor | currency: 'BRL' }}
+          </strong>
+        </li>
+      } @empty {
+        <li class="vazio">Nenhuma movimentação em {{ nomeMes() }}.</li>
+      }
+    </ul>
+   </section>
+  </div>
+  }
+
+  <button class="botao-novo" (click)="adicionarNovaMovimentacao()">+ Nova movimentação</button>
+
+  @if (modalAberto()) {
+    <!-- clicar no fundo escuro fecha o modal -->
+    <div class="modal-fundo" (click)="fecharModal()">
+      <!-- stopPropagation evita que clicar dentro do modal feche ele -->
+      <div class="modal" (click)="$event.stopPropagation()">
+        <h2>Nova movimentação</h2>
+
+        <form [formGroup]="formMovimentacao" (ngSubmit)="salvarMovimentacao()">
+          <label>
+            Tipo
+            <select formControlName="tipo">
+              <option value="DESPESA">Despesa</option>
+              <option value="RECEITA">Receita</option>
+            </select>
+          </label>
+          <label>
+            Descrição
+            <input type="text" formControlName="descricao" maxlength="200" />
+          </label>
+          <label>
+            Categoria
+            <!-- [ngValue] guarda o id como number no form (value guardaria texto) -->
+            <select formControlName="categoriaId">
+              <option [ngValue]="0" disabled>Selecione...</option>
+              @for (c of categorias(); track c.id) {
+                <option [ngValue]="c.id">{{ c.nome }}</option>
+              }
+            </select>
+          </label>
+          <p class="linha-categoria">
+            @if (categorias().length === 0) {
+              <span class="despesa">Você ainda não tem categorias.</span>
+            }
+            <button type="button" class="botao-link" (click)="abrirModalCategoria()">+ Nova categoria</button>
+          </p>
+          <label>
+            Valor
+            <input type="number" formControlName="valor" step="0.01" min="0.01" />
+          </label>
+          <label>
+            Data
+            <input type="date" formControlName="dataMovimentacao" />
+          </label>
+
+          @if (formMovimentacao.invalid && formMovimentacao.touched) {
+            <p class="despesa">Preencha todos os campos corretamente.</p>
+          }
+          @if (erroMov()) {
+            <p class="despesa">{{ erroMov() }}</p>
+          }
+
+          <div class="modal-acoes">
+            <button type="button" class="botao-secundario" (click)="fecharModal()">Cancelar</button>
+            <button type="submit" [disabled]="salvando()">
+              {{ salvando() ? 'Salvando...' : 'Salvar' }}
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  }
+
+  <!-- vem depois no HTML, então aparece por cima do modal de movimentação se os dois estiverem abertos -->
+  @if (modalCategoriaAberto()) {
+    <div class="modal-fundo" (click)="fecharModalCategoria()">
+      <div class="modal modal-pequeno" (click)="$event.stopPropagation()">
+        <h2>Nova categoria</h2>
+
+        <form [formGroup]="formCategoria" (ngSubmit)="salvarCategoria()">
+          <label>
+            Nome
+            <input type="text" formControlName="nome" maxlength="80" placeholder="Ex.: Alimentação" />
+          </label>
+
+          @if (formCategoria.invalid && formCategoria.touched) {
+            <p class="despesa">Informe o nome da categoria.</p>
+          }
+          @if (erroCategoria()) {
+            <p class="despesa">{{ erroCategoria() }}</p>
+          }
+
+          <div class="modal-acoes">
+            <button type="button" class="botao-secundario" (click)="fecharModalCategoria()">Cancelar</button>
+            <button type="submit" [disabled]="salvandoCategoria()">
+              {{ salvandoCategoria() ? 'Salvando...' : 'Salvar' }}
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  }
+</main>
