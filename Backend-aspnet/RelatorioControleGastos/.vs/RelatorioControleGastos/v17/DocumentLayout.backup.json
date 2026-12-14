@@ -1,0 +1,259 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\controller\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\controller\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\security\\claimsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\security\\claimsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\relatoriocontrolegastos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\relatoriocontrolegastos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\service\\categoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\service\\categoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\models\\categoriamapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\models\\categoriamapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\models\\categoriaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\models\\categoriaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\models\\categoriarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\models\\categoriarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\models\\movimentacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\models\\movimentacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\models\\dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\models\\dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|c:\\users\\flavio\\desktop\\projetos\\controlegastoscomassistenteia\\backend-aspnet\\relatoriocontrolegastos\\relatoriocontrolegastos\\models\\tipomovimentacao.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A85A2732-5690-453C-AE91-494D8CCA89CF}|RelatorioControleGastos\\RelatorioControleGastos.csproj|solutionrelative:relatoriocontrolegastos\\models\\tipomovimentacao.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClaimsExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\security\\ClaimsExtensions.cs",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\security\\ClaimsExtensions.cs",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\security\\ClaimsExtensions.cs",
+              "RelativeToolTip": "RelatorioControleGastos\\security\\ClaimsExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:28:11.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RelatorioControleGastos",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\RelatorioControleGastos.csproj",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\RelatorioControleGastos.csproj",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\RelatorioControleGastos.csproj",
+              "RelativeToolTip": "RelatorioControleGastos\\RelatorioControleGastos.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-13T20:22:52.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriaMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\CategoriaMapper.cs",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\models\\CategoriaMapper.cs",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\CategoriaMapper.cs",
+              "RelativeToolTip": "RelatorioControleGastos\\models\\CategoriaMapper.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAIA3wA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:02:34.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriaService.cs",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\service\\CategoriaService.cs",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\service\\CategoriaService.cs",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\service\\CategoriaService.cs",
+              "RelativeToolTip": "RelatorioControleGastos\\service\\CategoriaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:58:33.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoriaResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\CategoriaResponse.cs",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\models\\CategoriaResponse.cs",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\CategoriaResponse.cs",
+              "RelativeToolTip": "RelatorioControleGastos\\models\\CategoriaResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:55:59.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "dto.cs",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\dto.cs",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\models\\dto.cs",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\dto.cs",
+              "RelativeToolTip": "RelatorioControleGastos\\models\\dto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:52:31.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoriaRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\CategoriaRequest.cs",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\models\\CategoriaRequest.cs",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\CategoriaRequest.cs",
+              "RelativeToolTip": "RelatorioControleGastos\\models\\CategoriaRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:52:24.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\controller\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\controller\\CategoriaController.cs",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\controller\\CategoriaController.cs",
+              "RelativeToolTip": "RelatorioControleGastos\\controller\\CategoriaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:49:41.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\Program.cs",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\Program.cs",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\Program.cs",
+              "RelativeToolTip": "RelatorioControleGastos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:26:07.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\data\\AppDbContext.cs",
+              "RelativeToolTip": "RelatorioControleGastos\\data\\AppDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:23:03.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Movimentacao.cs",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\Movimentacao.cs",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\models\\Movimentacao.cs",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\Movimentacao.cs",
+              "RelativeToolTip": "RelatorioControleGastos\\models\\Movimentacao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:09:10.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TipoMovimentacao.cs",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\TipoMovimentacao.cs",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\models\\TipoMovimentacao.cs",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\models\\TipoMovimentacao.cs",
+              "RelativeToolTip": "RelatorioControleGastos\\models\\TipoMovimentacao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:08:31.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\appsettings.json",
+              "RelativeDocumentMoniker": "RelatorioControleGastos\\appsettings.json",
+              "ToolTip": "C:\\Users\\Flavio\\Desktop\\PROJETOS\\controleGastosComAssistenteIA\\Backend-aspnet\\RelatorioControleGastos\\RelatorioControleGastos\\appsettings.json",
+              "RelativeToolTip": "RelatorioControleGastos\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T19:05:56.026Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

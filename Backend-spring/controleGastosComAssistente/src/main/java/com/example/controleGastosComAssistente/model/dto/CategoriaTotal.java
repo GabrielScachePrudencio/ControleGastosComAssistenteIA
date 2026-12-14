@@ -1,4 +1,8 @@
 package com.example.controleGastosComAssistente.model.dto;
 
-public class CategoriaTotal {
+import java.math.BigDecimal;
+
+public record CategoriaTotal(
+        String categoria, BigDecimal total
+) {
 }

@@ -1,0 +1,11 @@
+@RelatorioControleGastos_HostAddress = http://localhost:5180
+
+GET {{RelatorioControleGastos_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{RelatorioControleGastos_HostAddress}}/todos/1
+Accept: application/json
+
+###

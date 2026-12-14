@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "RelatorioControleGastos.controller.CategoriaController",
+    "Method": "Add",
+    "RelativePath": "categoria",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RelatorioControleGastos.models.CategoriaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RelatorioControleGastos.controller.ResumoController",
+    "Method": "Get",
+    "RelativePath": "resumo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mes",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

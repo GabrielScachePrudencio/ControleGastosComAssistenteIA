@@ -1,4 +1,3 @@
 package com.example.controleGastosComAssistente.model.dto;
 
-public class ChatResponse {
-}
+public record ChatResponse(String resposta) {}
